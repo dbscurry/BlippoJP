@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ttf binary
+# Preserve the upstream OFL whitespace and the installed dictionary's byte hash.
+THIRD_PARTY_NOTICES.txt text eol=lf -whitespace
+translations/ja.tsv -text diff whitespace=cr-at-eol
